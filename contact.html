@@ -4,134 +4,245 @@
 <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Contact - My Yash-Ecommerce</title>
+    <title>Contact - Yash Ecommerce</title>
 
-    <!-- Bootstrap CSS -->
+    <!-- Bootstrap -->
     <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
-    <!-- Font Awesome for icons -->
+    <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
-    <!-- Custom CSS -->
-    <link rel="stylesheet" href="assets/css/style.css">
 
     <style>
-        /* Extra styling for contact page */
+        /* -------- General -------- */
+        body {
+            background: #f3f4f6;
+            font-family: 'Poppins', sans-serif;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        /* -------- Header Navbar -------- */
+        .navbar {
+            background-color: #fff !important;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+        }
+
+        .navbar-brand img {
+            transition: transform 0.3s ease;
+        }
+
+        .navbar-brand img:hover {
+            transform: scale(1.05);
+        }
+
+        .nav-link {
+            font-weight: 500;
+            color: #444 !important;
+            transition: color 0.3s;
+        }
+
+        .nav-link:hover {
+            color: #7a3fff !important;
+        }
+
+        /* -------- Contact Header -------- */
         .contact-header {
-            background: linear-gradient(135deg, #b959e6, #9671d0);
+            background: linear-gradient(135deg, #7a3fff, #b366ff);
             color: white;
-            padding: 80px 0;
+            padding: 90px 0;
             text-align: center;
+            border-bottom-left-radius: 60px;
+            border-bottom-right-radius: 60px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
         }
 
         .contact-header h1 {
-            font-size: 2.5rem;
-            font-weight: bold;
+            font-weight: 700;
+            font-size: 2.8rem;
         }
 
-        .contact-info {
-            background: #f8f9fa;
-            padding: 50px 0;
-            border-radius: 10px;
+        .contact-header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
         }
 
-        .contact-info i {
-            font-size: 1.8rem;
-            color: #007bff;
+        /* -------- Info Cards -------- */
+        .info-card {
+            background: rgba(255, 255, 255, 0.85);
+            border-radius: 16px;
+            padding: 30px;
+            transition: all 0.4s ease;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            backdrop-filter: blur(10px);
         }
 
+        .info-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 8px 25px rgba(122, 63, 255, 0.2);
+        }
+
+        .info-card i {
+            font-size: 2rem;
+            color: #7a3fff;
+        }
+
+        .info-card h5 {
+            margin-top: 15px;
+            font-weight: 600;
+        }
+
+        .info-card p {
+            margin-bottom: 0;
+            color: #555;
+        }
+
+        /* -------- Contact Form -------- */
         .contact-form {
-            background: white;
+            background: #fff;
             padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+            transition: 0.3s ease-in-out;
+        }
+
+        .contact-form:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(122, 63, 255, 0.2);
+        }
+
+        .contact-form h3 {
+            font-weight: 600;
+            text-align: center;
+            margin-bottom: 25px;
+            color: #7a3fff;
+        }
+
+        .form-control {
             border-radius: 10px;
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            border: 1.5px solid #ddd;
+            padding: 12px 15px;
+            transition: 0.3s;
         }
 
-        .contact-form button {
-            background: #df0404;
+        .form-control:focus {
+            border-color: #7a3fff;
+            box-shadow: 0 0 5px rgba(122, 63, 255, 0.3);
+        }
+
+        .btn-submit {
+            background: linear-gradient(90deg, #7a3fff, #b366ff);
             color: white;
+            font-weight: 600;
+            border-radius: 10px;
+            padding: 12px;
             border: none;
+            transition: 0.3s ease;
         }
 
-        .contact-form button:hover {
-            background: #0056b3;
+        .btn-submit:hover {
+            transform: translateY(-2px);
+            background: linear-gradient(90deg, #6b2ef9, #9e57ff);
+        }
+
+        /* -------- Footer -------- */
+        footer {
+            background: #fff;
+            border-top: 1px solid #eee;
+            padding: 25px 0;
+        }
+
+        footer p {
+            color: #555;
+            margin-bottom: 8px;
+        }
+
+        footer a {
+            transition: 0.3s ease;
+        }
+
+        footer a:hover {
+            transform: scale(1.2);
+            color: #7a3fff !important;
         }
     </style>
 </head>
 
 <body>
-    <!-- Header -->
-    <section class="header_menu">
-        <div class="container-fluid px-0 shadow">
-            <nav class="navbar navbar-expand-lg navbar-light bg-light py-3">
-                <a class="navbar-brand pl-5" href="index.html">
-                    <img src="assets/images/logo.png" width="120" alt="Logo">
-                </a>
-                <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="navbarNav">
-                    <ul class="navbar-nav mx-auto">
-                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
-                        <li class="nav-item"><a class="nav-link" href="product.html">Products</a></li>
-                        <li class="nav-item"><a class="nav-link" href="category.html">Categories</a></li>
-                        <li class="nav-item active"><a class="nav-link" href="contact.html">Contact</a></li>
-                    </ul>
-                </div>
-            </nav>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg navbar-light">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="assets/images/logo.png" width="120" alt="Logo">
+            </a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="product.html">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="category.html">Categories</a></li>
+                    <li class="nav-item active"><a class="nav-link" href="contact.html">Contact</a></li>
+                </ul>
+            </div>
         </div>
-    </section>
+    </nav>
 
-    <!-- Contact Header -->
+    <!-- Hero Section -->
     <section class="contact-header">
         <div class="container">
-            <h1>Get in Touch</h1>
-            <p class="lead mb-0">We’d love to hear from you, feel free to reach out!</p>
+            <h1>Contact Us</h1>
+            <p>Have a question or feedback? Let’s talk!</p>
         </div>
     </section>
 
     <!-- Contact Info -->
-    <section class="contact-info my-5">
-        <div class="container">
-            <div class="row text-center">
-                <div class="col-md-4 mb-4">
+    <section class="container py-5">
+        <div class="row text-center gy-4">
+            <div class="col-md-4 mb-4">
+                <div class="info-card">
                     <i class="fas fa-user"></i>
                     <h5 class="mt-3">Yash Bajpai</h5>
                     <p>Owner</p>
                 </div>
-                <div class="col-md-4 mb-4">
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="info-card">
                     <i class="fas fa-map-marker-alt"></i>
                     <h5 class="mt-3">Address</h5>
                     <p>Bajeria, Sawaimadhopur, Rajasthan - 440018</p>
                 </div>
-                <div class="col-md-4 mb-4">
+            </div>
+            <div class="col-md-4 mb-4">
+                <div class="info-card">
                     <i class="fas fa-envelope"></i>
                     <h5 class="mt-3">Email</h5>
-                    <p><a href="mailto:korediksha30@gmail.com">bajpaiyash930@gmail.com</a></p>
+                    <p><a href="mailto:bajpaiyash930@gmail.com">bajpaiyash930@gmail.com</a></p>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Contact Form -->
-    <section class="container my-5">
-        <div class="row">
-            <div class="col-md-6 mx-auto">
+    <section class="container mb-5">
+        <div class="row justify-content-center">
+            <div class="col-md-7">
                 <div class="contact-form">
-                    <h3 class="text-center mb-4">Send a Message</h3>
+                    <h3>Send a Message</h3>
                     <form id="contact-form">
                         <div class="form-group">
                             <label>Your Name</label>
                             <input type="text" class="form-control" placeholder="Enter your name" required>
                         </div>
-                        <div class="form-group">
+                        <div class="form-group mt-3">
                             <label>Your Email</label>
                             <input type="email" class="form-control" placeholder="Enter your email" required>
                         </div>
-                        <div class="form-group">
-                            <label>Query/Message</label>
+                        <div class="form-group mt-3">
+                            <label>Message</label>
                             <textarea class="form-control" rows="4" placeholder="Write your message here..."
                                 required></textarea>
                         </div>
-                        <button type="submit" class="btn btn-block mt-3">Send Message</button>
+                        <button type="submit" class="btn btn-submit w-100 mt-4">Send Message</button>
                     </form>
                 </div>
             </div>
@@ -139,29 +250,29 @@
     </section>
 
     <!-- Footer -->
-    <footer class="text-center py-4 bg-light">
-        <p class="mb-0">&copy; 2025 My E-Shop | Developed by <strong>Yash Bajpai</strong></p>
-        <div class="mt-2">
-            <a href="https://www.facebook.com/yashb.yashb.37" target="_blank" class="text-primary mx-2"><i
-                    class="fab fa-facebook"></i></a>
-            <a href="#" class="text-info mx-2"><i class="fab fa-twitter"></i></a>
-            <a href="https://www.instagram.com/yashbajpai86/" target="_blank" class="text-danger mx-2"><i
-                    class="fab fa-instagram"></i></a>
-            <a href="https://github.com/yashbajpai888" target="_blank" class="text-dark mx-2"><i
-                    class="fab fa-github"></i></a>
+    <footer class="text-center">
+        <div class="container">
+            <p>&copy; 2025 My E-Shop | Developed by <strong>Yash Bajpai</strong></p>
+            <div>
+                <a href="https://www.facebook.com/yashb.yashb.37" target="_blank" class="text-primary mx-2"><i
+                        class="fab fa-facebook"></i></a>
+                <a href="#" class="text-info mx-2"><i class="fab fa-twitter"></i></a>
+                <a href="https://www.instagram.com/yashbajpai86/" target="_blank" class="text-danger mx-2"><i
+                        class="fab fa-instagram"></i></a>
+                <a href="https://github.com/yashbajpai888" target="_blank" class="text-dark mx-2"><i
+                        class="fab fa-github"></i></a>
+            </div>
         </div>
     </footer>
 
-    <!-- Bootstrap JS -->
+    <!-- Scripts -->
     <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
     <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
-
-    <!-- Optional JS to handle form (demo) -->
     <script>
         document.getElementById('contact-form').addEventListener('submit', function (e) {
             e.preventDefault();
-            alert('Thank you, your message has been sent successfully!');
+            alert('Thank you! Your message has been received successfully.');
             this.reset();
         });
     </script>
